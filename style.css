@@ -1626,6 +1626,25 @@ button.single_add_to_cart_button {
 }
 .footer-col ul a:hover { color: #fff; }
 
+@media (max-width: 480px) {
+  .footer-col {
+    text-align: center;
+  }
+
+  .footer-brand
+  {
+    text-align: center;
+  }
+  
+  .footer-logo {
+    justify-content: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+
 .footer-newsletter input[type=email] {
   width: 100%;
   padding: 10px 14px;

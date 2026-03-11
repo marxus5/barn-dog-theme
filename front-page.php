@@ -65,7 +65,7 @@ get_header();
             </div>
             <div class="mission-stats" role="list">
                 <div class="stat-card" role="listitem">
-                    <div class="stat-number">60+</div>
+                    <div class="stat-number">+60</div>
                     <div class="stat-label">Years in Business</div>
                 </div>
                 <div class="stat-card" role="listitem">
@@ -73,7 +73,7 @@ get_header();
                     <div class="stat-label">Lifetime Warranty</div>
                 </div>
                 <div class="stat-card" role="listitem">
-                    <div class="stat-number">4</div>
+                    <div class="stat-number">+10</div>
                     <div class="stat-label">Color Options</div>
                 </div>
                 <div class="stat-card" role="listitem">
