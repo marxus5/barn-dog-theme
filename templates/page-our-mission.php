@@ -109,7 +109,7 @@ get_header();
                 <?php if ( barn_dog_woo_active() ) : ?>
                     <a href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>" class="btn btn-outline">Shop Now</a>
                 <?php endif; ?>
-                <a href="mailto:barndoghouse@gmail.com" class="btn btn-outline">Contact Us</a>
+                    <a href="<?php echo esc_url( home_url( '/contact' ) ); ?>" class="btn btn-outline">Contact Us</a>
             </div>
         </div>
     </div>
