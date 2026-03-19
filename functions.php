@@ -5,7 +5,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-define( 'BARN_DOG_VERSION', '1.0.0' );
+define( 'BARN_DOG_VERSION', '1.0.1' ); // change this each time
 define( 'BARN_DOG_DIR', get_template_directory() );
 define( 'BARN_DOG_URI', get_template_directory_uri() );
 
