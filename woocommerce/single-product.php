@@ -250,6 +250,12 @@ $all_ids       = array_unique( array_filter( array_merge( $main_image_id ? [ $ma
   </div>
   <?php endif; ?>
 
+  <div class="text-center" style="margin-top:48px;">
+      <a href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>" class="btn btn-primary">
+          View All Products
+      </a>
+  </div>
+
  </div><!-- .container -->
 </div><!-- .single-product-wrap -->
 

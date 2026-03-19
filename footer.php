@@ -16,9 +16,9 @@
                 <div class="feature-desc">Delivered anywhere in the continental US</div>
             </div>
             <div class="feature-item">
-                <div class="feature-icon" aria-hidden="true">🎨</div>
-                <div class="feature-title">Pick Your Colors</div>
-                <div class="feature-desc">Custom color combinations available</div>
+                <div class="feature-icon" aria-hidden="true">🕊️</div>
+                <div class="feature-title">Every Sale Gives Back</div>
+                <div class="feature-desc">Supporting trafficking survivors &amp; orphans in India</div>
             </div>
             <div class="feature-item">
                 <div class="feature-icon" aria-hidden="true">👨‍👩‍👧‍👦</div>
@@ -106,7 +106,7 @@
                 <h4>Get In Touch</h4>
                 <p style="font-size:0.9rem;margin-bottom:12px;">For custom orders and shipping quotes, contact a Barn Dog representative.</p>
                 <p style="font-size:0.9rem;margin-bottom:20px;">
-                <a href="<?php echo esc_url( get_page_link( get_page_by_path( 'contact-us' )->ID ) ); ?>" class="btn btn-outline">Contact Us</a>
+                    📧 <a href="mailto:barndoghouse@gmail.com" style="color:rgba(255,255,255,0.65);">barndoghouse@gmail.com</a>
                 </p>
                 <h4 style="margin-top:8px;">Stay Updated</h4>
                 <?php if ( function_exists( 'mc4wp_form' ) ) : ?>

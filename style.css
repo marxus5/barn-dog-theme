@@ -1626,25 +1626,6 @@ button.single_add_to_cart_button {
 }
 .footer-col ul a:hover { color: #fff; }
 
-@media (max-width: 480px) {
-  .footer-col {
-    text-align: center;
-  }
-
-  .footer-brand
-  {
-    text-align: center;
-  }
-  
-  .footer-logo {
-    justify-content: center;
-  }
-
-  .footer-social {
-    justify-content: center;
-  }
-}
-
 .footer-newsletter input[type=email] {
   width: 100%;
   padding: 10px 14px;
@@ -2622,4 +2603,122 @@ button.single_add_to_cart_button {
   .thankyou-confirm-card__inner { flex-direction: column; gap: 14px; }
   .thankyou-email-nudge { flex-direction: column; }
   .thankyou-section { padding: 20px; }
+}
+
+/* ============================================================
+   GIVING / MISSION SECTIONS
+   ============================================================ */
+
+/* Front page giving banner */
+.giving-section {
+  background: var(--bd-charcoal);
+  position: relative;
+  overflow: hidden;
+}
+.giving-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 10% 60%, rgba(139,32,32,0.18) 0%, transparent 50%),
+    radial-gradient(circle at 90% 20%, rgba(200,146,42,0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Giving card grid */
+.giving-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 768px) { .giving-grid { grid-template-columns: 1fr; } }
+
+.giving-grid--large { gap: 32px; }
+
+/* Light cards (front page) */
+.giving-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-top: 3px solid var(--bd-barn-red);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+}
+
+/* Dark cards (mission page — same charcoal bg so more contrast needed) */
+.giving-card--dark {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-top: 3px solid var(--bd-gold);
+  position: relative;
+}
+
+.giving-card__num {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.07);
+  line-height: 1;
+  margin-bottom: 12px;
+  letter-spacing: -2px;
+}
+
+.giving-card__icon {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  line-height: 1;
+}
+
+.giving-card h3 {
+  font-size: 1.25rem;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.giving-card p {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.8;
+  margin-bottom: 0;
+}
+
+.giving-card__note {
+  color: rgba(255,255,255,0.45) !important;
+  font-size: 0.85rem !important;
+  font-style: italic;
+  margin-top: 14px !important;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 14px !important;
+}
+
+/* Closing quote on mission page */
+.giving-closing-quote {
+  text-align: center;
+  margin-top: 56px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.giving-closing-quote p {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  color: rgba(255,255,255,0.8);
+  font-style: italic;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Footer note on front page giving section */
+.giving-footer-note {
+  text-align: center;
+  margin-top: 52px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.8vw, 1.3rem);
+  font-style: italic;
+  color: rgba(255,255,255,0.65);
+  position: relative;
+  z-index: 1;
 }

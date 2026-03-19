@@ -45,9 +45,14 @@ get_header();
             <div class="sidebar-widget" style="background:var(--bd-barn-red);border-radius:var(--radius);">
                 <h3 style="color:#fff;border-color:rgba(255,255,255,0.3);">Custom Order?</h3>
                 <p style="font-size:0.88rem;color:rgba(255,255,255,0.85);margin-bottom:16px;">Need a specific color or size? We do custom builds!</p>
-                <a href="mailto:support@thebarndog.org" class="btn btn-outline" style="width:100%;justify-content:center;font-size:0.82rem;">
-                    Get a Quote
+                <div class="hero-actions">
+                <a href="<?php echo esc_url( get_page_link( get_page_by_path( 'contact-us' )->ID ) ); ?>" class="btn btn-outline">                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        Get a Quote
                 </a>
+            </div>
             </div>
         </aside>
 
@@ -73,6 +78,8 @@ get_header();
             <?php else : ?>
                 <?php do_action( 'woocommerce_no_products_found' ); ?>
             <?php endif; ?>
+
+            
         </div>
 
     </div>

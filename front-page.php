@@ -12,7 +12,10 @@ get_header();
 <section class="hero" aria-label="Hero">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-content">
-        <span class="hero-eyebrow">Est. 1963 · Family Built · Lifetime Guaranteed</span>
+        <span class="hero-eyebrow">Est. 1963 · Family Built · Purpose Driven</span>
+        <!-- <h1 class="hero-title">
+            Barn <span>Dog</span><br>Houses
+        </h1> -->
         <div class="hero-logo">
             <?php
             $logo_id = get_theme_mod( 'custom_logo' ); 
@@ -22,10 +25,7 @@ get_header();
                 
             <?php endif; ?>
             </div>
-        <!-- <h1 class="hero-title">
-            Barn Dog
-        </h1> -->
-        <p class="hero-subtitle">Creators of Barn Dog: the Lifetime Mini Pole Barn Dog House.<br>Pick your colors, pick your size — delivered to your door.</p>
+        <p class="hero-subtitle">Creators of the Lifetime Mini Pole Barn Dog House.<br>Built with craftsmanship. Sold with purpose.</p>
         <div class="hero-actions">
             <?php if ( barn_dog_woo_active() ) : ?>
                 <a href="<?php echo esc_url( wc_get_page_permalink( 'shop' ) ); ?>" class="btn btn-primary">
@@ -49,32 +49,27 @@ get_header();
         <div class="mission-grid">
             <div>
                 <span class="section-eyebrow">Our Story</span>
-                <h2 class="section-title" id="about-title">Built on Sixty Years of Craftsmanship</h2>
+                <h2 class="section-title" id="about-title">Built on Sixty Years of Craftsmanship — and a Bigger Purpose</h2>
                 <div class="section-line"></div>
                 <blockquote class="mission-quote">
                     "Since 1963, our family has built Lifetime post frame buildings. We are now offering Lifetime Mini Pole Barn Dog houses. Pick your colors, pick your size and we'll ship it right to your front door. Each Barn Dog house comes with a lifetime warranty. God's speed!"
                     <cite class="mission-attribution">— John Harger III, Owner</cite>
                 </blockquote>
-                <?php
-                $mission_page = get_page_by_path( 'our-mission' );
-                if ( $mission_page ) : ?>
-                    <a href="<?php echo esc_url( get_permalink( $mission_page ) ); ?>" class="btn btn-dark" style="margin-top:28px;">
-                        Read Our Full Mission
-                    </a>
-                <?php endif; ?>
+                
+                
             </div>
             <div class="mission-stats" role="list">
                 <div class="stat-card" role="listitem">
-                    <div class="stat-number">+60</div>
-                    <div class="stat-label">Years in Business</div>
+                    <div class="stat-number">60+</div>
+                    <div class="stat-label">Years of Craftsmanship</div>
                 </div>
                 <div class="stat-card" role="listitem">
                     <div class="stat-number">∞</div>
-                    <div class="stat-label">Lifetime Warranty</div>
+                    <div class="stat-label">Year Warranty</div>
                 </div>
                 <div class="stat-card" role="listitem">
-                    <div class="stat-number">+10</div>
-                    <div class="stat-label">Color Options</div>
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Causes We Support</div>
                 </div>
                 <div class="stat-card" role="listitem">
                     <div class="stat-number">100%</div>
@@ -83,6 +78,49 @@ get_header();
             </div>
         </div>
     </div>
+</section>
+
+
+<!-- ============================================================
+     GIVING MISSION BANNER
+     ============================================================ -->
+<section class="giving-section section-pad" aria-labelledby="giving-title">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-eyebrow" style="color:var(--bd-tan);">Every Purchase Gives Back</span>
+            <h2 class="section-title" id="giving-title" style="color:#fff;">More Than a Dog House</h2>
+            <div class="section-line"></div>
+            <p class="section-sub" style="color:rgba(255,255,255,0.7);max-width:640px;margin:0 auto 52px;">
+                We believe a business should be a force for good. A portion of every Barn Dog sale is directed toward two missions that matter deeply to our family.
+            </p>
+        </div>
+        <div class="giving-grid">
+            <div class="giving-card">
+                <div class="giving-card__icon" aria-hidden="true">🕊️</div>
+                <h3>Fighting Human Trafficking</h3>
+                <p>A share of every sale supports organizations working on the front lines to rescue, rehabilitate, and restore the lives of human sex trafficking survivors. These are some of the most vulnerable people on earth — and they deserve to be fought for.</p>
+            </div>
+            <div class="giving-card">
+                <div class="giving-card__icon" aria-hidden="true">🏡</div>
+                <h3>Orphanages in India</h3>
+                <p>We fund orphanages in India that provide shelter, food, education, and love to abandoned children. Every child deserves a safe place to call home — and your purchase helps make that possible for kids who have nothing.</p>
+            </div>
+        </div>
+        <p class="giving-footer-note">
+            Your dog gets a lifetime home. A child gets hope. That's the Barn Dog mission.
+        </p>
+        <div class="text-center">
+
+            <?php
+            $mission_page = get_page_by_path( 'our-mission' );
+            if ( $mission_page ) : ?>
+                <a href="<?php echo esc_url( get_permalink( $mission_page ) ); ?>" class="btn btn-dark">
+                    Read Our Full Mission
+                </a>
+                <?php endif; ?>
+            </div>
+    </div>
+   
 </section>
 
 
