@@ -197,7 +197,7 @@ p { margin-bottom: 1rem; }
   font-size: 1.2rem;
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 1050px) {
   .nav-toggle { display: block; }
 
   .nav-menu {
@@ -430,14 +430,16 @@ p { margin-bottom: 1rem; }
 
 .mission-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 80px;
   align-items: center;
 }
 
 @media (max-width: 768px) {
-  .mission-grid { grid-template-columns: 1fr; gap: 40px; }
+  .mission-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 }
+
+.mission-grid > * { min-width: 0; }
 
 .mission-quote {
   font-family: var(--font-display);
@@ -464,7 +466,7 @@ p { margin-bottom: 1rem; }
 
 .mission-stats {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
 }
 
@@ -492,6 +494,24 @@ p { margin-bottom: 1rem; }
   letter-spacing: 0.1em;
   color: var(--bd-steel);
   font-weight: 600;
+}
+
+@media (max-width: 480px) {
+  .mission-quote {
+    padding-left: 20px;
+    font-size: clamp(1.05rem, 4.7vw, 1.2rem);
+  }
+
+  .mission-stats { gap: 16px; }
+
+  .stat-card { padding: 20px 12px; }
+
+  .stat-number { font-size: clamp(2rem, 10vw, 2.8rem); }
+
+  .stat-label {
+    font-size: clamp(0.68rem, 3.2vw, 0.85rem);
+    letter-spacing: 0.08em;
+  }
 }
 
 /* ============================================================

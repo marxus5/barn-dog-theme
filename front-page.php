@@ -307,38 +307,6 @@ get_header();
 </section>
 
 
-<!-- ============================================================
-     TESTIMONIALS
-     ============================================================ -->
-<section class="testimonials-section section-pad" aria-labelledby="testimonials-title">
-    <div class="container">
-        <div class="section-header">
-            <span class="section-eyebrow">What Customers Say</span>
-            <h2 class="section-title" id="testimonials-title">Happy Pups, Happy Owners</h2>
-            <div class="section-line"></div>
-        </div>
-        <div class="testimonials-grid">
-            <?php
-            $testimonials = [
-                [ 'text' => 'Absolutely love our Barn Dog house! It\'s built like a tank — beautifully made and our golden retriever moved right in the day it arrived.', 'name' => 'Sarah M.', 'loc' => 'Ohio', 'init' => 'S' ],
-                [ 'text' => 'Ordered the large Red & White and it looks incredible in our backyard. Shipped faster than expected and the quality is outstanding.', 'name' => 'Dave R.', 'loc' => 'Indiana', 'init' => 'D' ],
-                [ 'text' => 'The lifetime warranty alone sold me. Three years in and it still looks brand new. Best investment I\'ve made for my dogs.', 'name' => 'Karen T.', 'loc' => 'Michigan', 'init' => 'K' ],
-            ];
-            foreach ( $testimonials as $t ) : ?>
-            <div class="testimonial-card">
-                <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-                <p class="testimonial-text">"<?php echo esc_html( $t['text'] ); ?>"</p>
-                <div class="testimonial-author">
-                    <div class="testimonial-avatar" aria-hidden="true"><?php echo esc_html( $t['init'] ); ?></div>
-                    <div>
-                        <div class="testimonial-name"><?php echo esc_html( $t['name'] ); ?></div>
-                        <div class="testimonial-location"><?php echo esc_html( $t['loc'] ); ?></div>
-                    </div>
-                </div>
-            </div>
-            <?php endforeach; ?>
-        </div>
-    </div>
-</section>
+
 
 <?php get_footer(); ?>
